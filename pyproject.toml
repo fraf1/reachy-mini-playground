@@ -7,10 +7,11 @@ requires-python = ">=3.13"
 dependencies = [
     "reachy-mini[mujoco]>=1.0.0rc5",
     "reachy-mini-dances-library>=0.2.1",
-    "pynput>=1.8.1",
+    "pynput>=1.8.1"
 ]
 
 [dependency-groups]
 dev = [
+    "ipython>=9.6.0",
     "pytest>=8.4.2",
 ]
